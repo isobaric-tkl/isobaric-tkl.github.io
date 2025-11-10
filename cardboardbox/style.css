@@ -1,0 +1,31 @@
+body {
+    padding: 0px;
+    margin: 0px;
+    overflow: scroll;
+    background-color: rgb(32, 32, 32);
+
+    align-items: center;
+}
+
+#top_nav-left {
+    height: 50px;
+    border: solid 2px white;
+    border-radius: 3px;
+    border-top: hidden;
+    border-left: hidden;
+    border-right: hidden;
+}
+
+#homepage-section_1 {
+    background-color: rgb(50, 50, 50);
+    width: 80%;
+    height: 500px;
+
+    /* this section is to align the object itself and the items within */
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5%;
+
+
+
+}
